@@ -1,0 +1,11 @@
+{{- $id := printf "random-cat-%d" .Ordinal -}}
+<img id="{{ $id }}" alt="Loading random cat..." style="max-width: 100%; height: auto;" />
+
+<script>
+  fetch('https://thecatapi.com')
+    .then(res => res.json())
+    .then(data => {
+      document.getElementById('{{ $id }}').src = data.at(0).url;
+    })
+    .catch(err => console.error('Failed to load cat:', err));
+</script>

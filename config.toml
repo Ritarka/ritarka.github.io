@@ -32,7 +32,7 @@ enableGitInfo = true
 [menu]
 
 [[menu.after]]
-  name = "Mail"
+  name = "Email"
   url = "mailto:ritarkasamanta@gmail.com"
   weight = 5
 
